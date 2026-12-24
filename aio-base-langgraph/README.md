@@ -1,8 +1,10 @@
 # aio-base-langgraph
 
-A small command-line LangGraph app, integrated with AIO through the acceldata-aio-tracer SDK. Start
-here to explore AIO's main features: traces, spans and sessions, token cost,
-and rules. No LLM API key needed.
+A multi-agent LangGraph workflow instrumented with AIO through the
+acceldata-aio-tracer SDK. Use it to explore AIO's core capabilities: traces,
+sessions, token cost and rules. No LLM API key required.
+
+Features: Traces, Sessions, Token cost, Rules
 
 The app is traced with the
 [`acceldata-aio-tracer`](https://pypi.org/project/acceldata-aio-tracer/) SDK and

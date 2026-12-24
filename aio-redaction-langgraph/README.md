@@ -1,8 +1,11 @@
 # aio-redaction-langgraph
 
-A small command-line LangGraph app, integrated with AIO through the acceldata-aio-tracer
-SDK. Pick this one to see how to keep personal and sensitive data out of AIO
-while you still trace and debug every run. No LLM API key needed.
+A customer-support LangGraph workflow instrumented with AIO through the
+acceldata-aio-tracer SDK. Use it to see how to keep personal and sensitive data
+out of AIO while retaining full tracing and debugging of every run. No LLM API
+key required.
+
+Features: Redaction, Traces
 
 The app is traced with the
 [`acceldata-aio-tracer`](https://pypi.org/project/acceldata-aio-tracer/) SDK. One
